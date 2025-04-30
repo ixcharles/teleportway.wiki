@@ -1,11 +1,7 @@
 # TeleportWay
-#### Every world, one step away.
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/H2H61DN2C9)
 
-
-
-### Teleportation and spawn management in Minecraft
 TeleportWay is the ultimate teleportation and spawn management solution for Minecraft servers. From casual adventures to massive RPG hubs, TeleportWay offers instant, safe, and customizable travel across your worlds. Seamlessly manage warps, homes, spawns, and teleport requests — all with unrivaled performance and player experience.
 
 ## Features
