@@ -7,24 +7,35 @@ Give your players full control over their journey! With TeleportWay, players can
 
 ## Commands
 
-- **/setspawn**: Creates a new spawn for the player running the command.
+Arguments: **<>** required, **[]** optional
 
-- **/spawn**: Teleports the players to its spawn. If not found, it will teleport to default one.
+- **/setspawn**: Creates a new spawn for the player running the command. **Requires: teleportway.command.setspawn**
 
-- **/delspawn**: Deletes player's spawn.
+> Can be in multiple ways:
+>
+> > /setspawn [target player] : This will set the target player spawn to your own position. **Requires: teleportway.command.setspawn.others**
+> >
+> > /setspawn [x] <y> <z> : This will set your spawn to x, y, z position. **Requires: teleportway.command.setspawn.pos**
+> >
+> > /setspawn [target player] [x] <y> <z> : This will set the target player spawn to x, y, z position. **Requires: teleportway.command.setspawn.others.pos**
 
-## Permissions
+- **/spawn**: Teleports the players to its spawn. If not found, it will teleport to default one. **Requires: teleportway.command.spawn**
 
-- **teleportway.command.setspawn**: Use /setspawn.
+> Can be in multiple ways:
+>
+> > /spawn [target player] : This will teleport you to target player's spawn. **Requires: teleportway.command.spawn.others**
 
-- **teleportway.command.spawn**: Use /spawn.
+- **/delspawn**: Deletes player's spawn. **Requires: teleportway.command.delspawn**
 
-- **teleportway.command.delspawn**: Use /delspawn.
+> Can be in multiple ways:
+>
+> > /delspawn [target player] : This will delete the target player spawn. **Requires: teleportway.command.delspawn.others**
 
 ## Messages
 These are found inside messages.yml:
 
-- **no-spawn**: When no spawn is found and defaults to current one.
+- **no-spawn**: When you don't have any spawn.
+- **no-spawn-others**: When no spawn is found for target player.
 - **setspawn-success**: Using command /setspawn is successful.
 - **setspawn-fail**: Using command /setspawn failed, check console maybe.
 - **delspawn-success**: Using command /delspawn is successful.
